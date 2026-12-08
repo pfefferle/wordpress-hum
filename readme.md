@@ -3,7 +3,7 @@
 - Contributors: willnorris, pfefferle
 - Tags: shortlink, url shortener, diso, indieweb, shorturl
 - Requires at least: 6.5
-- Tested up to: 7.1
+- Tested up to: 7.2
 - Stable tag: 1.4.0
 - Requires PHP: 7.4
 - License: MIT
